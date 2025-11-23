@@ -1,5 +1,5 @@
 ARG SOLC_VER=0.8.28
-FROM ethereum/solc:${SOLC_VER}-alpine as solc
+FROM ethereum/solc:${SOLC_VER}-alpine AS solc
 
 FROM alpine:3.20.3
 
